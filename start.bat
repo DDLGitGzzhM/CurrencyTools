@@ -1,0 +1,6 @@
+@echo off
+echo Building CurrencyTools...
+go build -o bin/currency-tools.exe
+
+echo Starting CurrencyTools...
+start bin\currency-tools.exe

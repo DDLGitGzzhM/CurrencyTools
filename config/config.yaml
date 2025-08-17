@@ -1,0 +1,16 @@
+server:
+  port: 8080
+
+scraper:
+  max_days: 2
+  kol_profiles:
+    - https://www.binance.com/zh-CN/square/profile/square-creator-88888888
+
+ai:
+  provider: chatgpt
+  api_key: "sk-test-key"  # 这是一个测试密钥，实际使用时需要替换为真实的API密钥
+  api_endpoint: ""
+
+storage:
+  temp_path: "./data/temp"
+  export_path: "./data/exports"

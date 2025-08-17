@@ -1,0 +1,20 @@
+server:
+  port: 8080
+
+scraper:
+  # Maximum days to look back for articles
+  max_days: 2
+  # Default KOL profiles to monitor
+  kol_profiles:
+    - https://www.binance.com/zh-CN/square/profile/square-creator-88888888
+
+ai:
+  provider: chatgpt  # or deepseek
+  api_key: "your-api-key-here"  # Replace with your actual API key
+  api_endpoint: ""  # Optional, leave empty for default endpoint
+
+storage:
+  # Temporary storage path for scraped articles
+  temp_path: "./data/temp"
+  # Excel export path
+  export_path: "./data/exports"
